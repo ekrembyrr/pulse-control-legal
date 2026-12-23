@@ -1,0 +1,4 @@
+:root{color-scheme:light dark}
+body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:48px 20px;color:#1b1b1f;background:#fff}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:32px 0 6px}a{color:#2563d9}.dim{color:#5c5c66}
+@media(prefers-color-scheme:dark){body{color:#f0f0f4;background:#121217}a{color:#7ba6ff}.dim{color:#a3a3ad}}
